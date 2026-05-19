@@ -3,10 +3,10 @@
 **Interactive Business Intelligence Dashboard** for analyzing global chocolate sales performance.
 
 ## Sales Overview
-![Dashboard Preview](Sales Overview.png)  
+![Dashboard Preview](Sales_Overview.png)  
 
 ## Customer & Operation Analysis
-![Dashboard Preview](Customer & Operation Analysis.png)
+![Dashboard Preview](Customer_Operation.png)
 
 ##  Project Overview
 
